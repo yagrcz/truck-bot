@@ -3,8 +3,7 @@ import logging
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-BOT_TOKEN = os.environ["9084444859:AAFJsnFA3Jhxy9fQCT3TytiN8TRSWHOXqI8"]
-
+BOT_TOKEN = os.environ["BOT_TOKEN"]
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
     level=logging.INFO,
